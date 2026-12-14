@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     FileProvider path configuration.
+     Maps the logical name "attachments" to getFilesDir()/attachments/ so that
+     FileProvider can grant read-only URIs for attachment files to other apps
+     without exposing the full filesystem path.
+-->
+<paths>
+    <files-path
+        name="attachments"
+        path="attachments/" />
+</paths>

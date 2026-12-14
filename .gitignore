@@ -1,0 +1,26 @@
+# Android build output
+/build
+/app/build
+
+# Gradle caches
+/.gradle
+/app/.gradle
+
+# Android Studio project files
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml
+/.idea/caches/
+
+# Local machine config (never commit this — contains your SDK path)
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Key stores (never commit)
+*.jks
+*.keystore

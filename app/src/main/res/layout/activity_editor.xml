@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Create / edit entry screen.
+     Root id="root" is required by SystemBars.applyInsets().
+     Attachment views (attachmentName, progress, attach, remove) are present in
+     the layout but hidden by EntryEditorActivity until Batch 5.
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_medium">
+
+        <!-- Title (required) -->
+        <EditText
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_title"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:imeOptions="actionNext" />
+
+        <!-- Category with autocomplete (required) -->
+        <AutoCompleteTextView
+            android:id="@+id/category"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_category"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:imeOptions="actionNext"
+            android:completionThreshold="1" />
+
+        <!-- Tags (optional, comma-separated) -->
+        <EditText
+            android:id="@+id/tags"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_tags"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:imeOptions="actionNext" />
+
+        <!-- Summary (required, multi-line) -->
+        <EditText
+            android:id="@+id/summary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_summary"
+            android:inputType="textMultiLine"
+            android:minHeight="48dp"
+            android:lines="2"
+            android:gravity="top" />
+
+        <!-- Detailed notes (optional, multi-line, max 50 000 chars) -->
+        <EditText
+            android:id="@+id/notes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_notes"
+            android:inputType="textMultiLine"
+            android:minHeight="80dp"
+            android:lines="4"
+            android:gravity="top" />
+
+        <!-- ============================================================
+             Attachment section — HIDDEN until Batch 5
+             ============================================================ -->
+        <TextView
+            android:id="@+id/attachmentName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:layout_marginTop="@dimen/space_small"
+            android:visibility="gone" />
+
+        <ProgressBar
+            android:id="@+id/progress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/copying"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/attach"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/attach"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/remove"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/remove_attachment"
+            android:visibility="gone" />
+
+        <!-- ============================================================
+             Pin checkbox
+             ============================================================ -->
+        <CheckBox
+            android:id="@+id/pinned"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/pin"
+            android:layout_marginTop="@dimen/space_small" />
+
+        <!-- ============================================================
+             Action buttons
+             ============================================================ -->
+        <Button
+            android:id="@+id/save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/save"
+            android:layout_marginTop="@dimen/space_medium" />
+
+        <Button
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:id="@+id/cancel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cancel"
+            android:layout_marginTop="@dimen/space_small" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,91 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_medium">
+
+        <!-- ============================================================
+             Import / Export
+             ============================================================ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/export_section"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingBottom="@dimen/space_small" />
+
+        <Button
+            android:id="@+id/exportJson"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/export_json" />
+
+        <Button
+            android:id="@+id/exportCsv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/export_csv" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/import_section"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:paddingTop="@dimen/space_medium"
+            android:paddingBottom="@dimen/space_small" />
+
+        <Button
+            android:id="@+id/importJson"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/import_json" />
+
+        <Button
+            android:id="@+id/importCsv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/import_csv" />
+
+        <ProgressBar
+            android:id="@+id/progress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:contentDescription="@string/working" />
+
+        <!-- ============================================================
+             Demo sync settings
+             ============================================================ -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/warning_background"
+            android:padding="@dimen/space_medium"
+            android:layout_marginTop="@dimen/space_medium"
+            android:text="@string/sync_warning"
+            android:textSize="13sp" />
+
+        <Switch
+            android:id="@+id/syncToggle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_medium"
+            android:minHeight="48dp"
+            android:text="@string/sync_enable" />
+
+        <Button
+            android:id="@+id/viewSyncStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_small"
+            android:text="@string/view_sync_status" />
+
+    </LinearLayout>
+</ScrollView>

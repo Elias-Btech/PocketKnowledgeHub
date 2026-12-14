@@ -1,0 +1,5 @@
+// Root build file. The only thing declared here is the AGP version.
+// Use whatever version Android Studio generated for your project (9.1 or newer).
+plugins {
+    id 'com.android.application' version '9.5.0' apply false
+}

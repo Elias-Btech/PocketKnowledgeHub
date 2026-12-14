@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Internet and network-state are needed for the demo sync (Batch 7). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".PocketKnowledgeApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PocketKnowledge">
+
+        <!-- LAUNCHER: the main list / dashboard screen -->
+        <activity
+            android:name=".ui.main.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Create / edit an entry -->
+        <activity
+            android:name=".ui.editor.EntryEditorActivity"
+            android:exported="false" />
+
+        <!-- Read-only detail view of a single entry -->
+        <activity
+            android:name=".ui.detail.EntryDetailActivity"
+            android:exported="false" />
+
+        <!-- Manage categories (create / rename / delete) -->
+        <activity
+            android:name=".ui.category.CategoryActivity"
+            android:exported="false" />
+
+        <!-- Import / export + demo sync settings -->
+        <activity
+            android:name=".ui.settings.SettingsActivity"
+            android:exported="false" />
+
+        <!-- Demo sync status screen -->
+        <activity
+            android:name=".ui.sync.SyncStatusActivity"
+            android:exported="false" />
+
+        <!--
+            FileProvider gives other apps read-only access to a single
+            attachment file without exposing the full filesystem.
+            The authority "${applicationId}.files" must match the string
+            used in FileStorageManager when constructing the URI.
+        -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+</manifest>

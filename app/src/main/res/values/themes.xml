@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+         Light theme.
+         Parent: Material3 DayNight with no built-in ActionBar (we use MaterialToolbar
+         in the layout so we control its appearance directly).
+    -->
+    <style name="Theme.PocketKnowledge" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+    </style>
+</resources>

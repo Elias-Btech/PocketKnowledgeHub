@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Read-only detail screen for a single entry.
+     Root id="root" required by SystemBars.applyInsets().
+     Attachment "Open" button is hidden until Batch 5.
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_medium">
+
+        <!-- Entry title (large, bold) -->
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="@dimen/space_medium" />
+
+        <!-- All entry fields rendered as formatted text -->
+        <TextView
+            android:id="@+id/body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="15sp"
+            android:textIsSelectable="true"
+            android:lineSpacingMultiplier="1.3"
+            android:layout_marginBottom="@dimen/space_medium" />
+
+        <!-- Attachment name — hidden until Batch 5 -->
+        <TextView
+            android:id="@+id/attachmentName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <!-- Open attachment button — hidden until Batch 5 -->
+        <Button
+            android:id="@+id/open"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/open_attachment"
+            android:visibility="gone" />
+
+        <!-- Edit -->
+        <Button
+            android:id="@+id/edit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/edit"
+            android:layout_marginTop="@dimen/space_small" />
+
+        <!-- Mark reviewed -->
+        <Button
+            android:id="@+id/review"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/mark_reviewed"
+            android:layout_marginTop="@dimen/space_small" />
+
+        <!-- Pin / Unpin -->
+        <Button
+            android:id="@+id/pin"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/pin"
+            android:layout_marginTop="@dimen/space_small" />
+
+        <!-- Delete (destructive — shown in a different colour via tint) -->
+        <Button
+            android:id="@+id/delete"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/delete"
+            android:layout_marginTop="@dimen/space_small" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Sync status screen.
+     Root id="root" required by SystemBars.applyInsets().
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_medium">
+
+        <!-- WorkManager state -->
+        <TextView
+            android:id="@+id/workerStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:paddingBottom="@dimen/space_small" />
+
+        <!-- Pending uploads count -->
+        <TextView
+            android:id="@+id/pendingCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp" />
+
+        <!-- Permanently failed count -->
+        <TextView
+            android:id="@+id/failedCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:paddingBottom="@dimen/space_medium" />
+
+        <!-- Last attempt timestamp -->
+        <TextView
+            android:id="@+id/lastAttempt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13sp" />
+
+        <!-- Last success timestamp -->
+        <TextView
+            android:id="@+id/lastSuccess"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:paddingBottom="@dimen/space_medium" />
+
+        <!-- Retry button — only visible when there are failed entries -->
+        <Button
+            android:id="@+id/retryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sync_retry"
+            android:visibility="gone" />
+
+        <!-- Header for the failed-entry list -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sync_failed_header"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:paddingTop="@dimen/space_medium"
+            android:paddingBottom="@dimen/space_small" />
+
+        <!-- List of entries with permanent sync errors -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/failedList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>

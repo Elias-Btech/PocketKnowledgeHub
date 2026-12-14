@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand colour: deep teal used in the light theme -->
+    <color name="primary">#1F5C57</color>
+    <!-- Lighter teal used as the primary in the dark theme -->
+    <color name="primary_light">#8FD1C8</color>
+    <!-- Text / icon colour drawn on top of the primary colour -->
+    <color name="on_primary">#FFFFFF</color>
+    <!-- Text / icon colour drawn on top of primary_light in dark mode -->
+    <color name="on_primary_dark">#003733</color>
+    <!-- Amber background for the demo-sync warning banner -->
+    <color name="warning_background">#FFF3CD</color>
+</resources>

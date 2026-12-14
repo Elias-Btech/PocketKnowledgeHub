@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ================================================================
+         App identity
+         ================================================================ -->
+    <string name="app_name">Pocket Knowledge Hub</string>
+
+    <!-- ================================================================
+         Main list screen
+         ================================================================ -->
+    <string name="empty_entries">No entries yet. Tap + to create one.</string>
+    <string name="no_results">No entries match your search.</string>
+    <string name="search">Search title, tags, summary or notes</string>
+    <string name="add_entry">Add entry</string>
+
+    <!-- Dashboard counts: total entries | categories | pinned | pending sync -->
+    <!-- %1$d total  %2$d categories  %3$d pinned  %4$d pending -->
+    <string name="stats">Entries: %1$d  |  Categories: %2$d  |  Pinned: %3$d  |  Pending: %4$d</string>
+
+    <!-- Up to 3 recently-updated entry titles, comma-separated -->
+    <!-- %1$s comma-joined titles -->
+    <string name="recent">Recent: %1$s</string>
+
+    <!-- Category filter spinner first item -->
+    <string name="all_categories">All categories</string>
+
+    <!-- Sort order options (index matches KnowledgeEntryDao sort parameter) -->
+    <string-array name="sort_options">
+        <item>Newest first</item>
+        <item>Oldest first</item>
+        <item>Most reviewed</item>
+    </string-array>
+
+    <!-- ================================================================
+         Entry card (item_entry.xml)
+         ================================================================ -->
+    <!-- [pin] title -->
+    <string name="pinned_prefix">[pin] </string>
+
+    <!-- title [clip] when entry has an attachment -->
+    <string name="attachment_suffix"> [clip]</string>
+
+    <!-- %1$s category  %2$s tags  %3$d reviews  %4$s date  %5$s sync-status -->
+    <string name="entry_meta">%1$s  |  %2$s\nReviews: %3$d  |  %4$s  |  %5$s</string>
+
+    <!-- Sync status badges shown on cards and in the detail screen -->
+    <string name="synced">Synced</string>
+    <string name="pending">Pending</string>
+    <string name="sync_error_badge">Sync error</string>
+
+    <!-- Mark-reviewed button -->
+    <string name="mark_reviewed">Mark reviewed</string>
+
+    <!-- ================================================================
+         Snackbar Undo (swipe-to-delete)
+         ================================================================ -->
+    <string name="deleted">Entry deleted</string>
+    <string name="undo">Undo</string>
+
+    <!-- ================================================================
+         Editor screen (create / edit entry)
+         ================================================================ -->
+    <string name="hint_title">Title *</string>
+    <string name="hint_category">Category *</string>
+    <string name="hint_tags">Tags (comma-separated)</string>
+    <string name="hint_summary">Summary *</string>
+    <string name="hint_notes">Detailed notes (max 50,000 characters)</string>
+    <string name="pin">Pin to top</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Validation error messages -->
+    <string name="required">This field is required</string>
+    <string name="too_long">Notes exceed the 50,000-character limit</string>
+    <string name="save_failed">Could not save the entry. Please try again.</string>
+
+    <!-- ================================================================
+         Attachment UI
+         ================================================================ -->
+    <!-- %1$s display name of the attached file -->
+    <string name="attachment_label">Attachment: %1$s</string>
+    <string name="no_attachment">No attachment</string>
+    <string name="attach">Choose file (max 10 MB)</string>
+    <string name="remove_attachment">Remove attachment</string>
+    <string name="open_attachment">Open attachment</string>
+
+    <!-- Progress description for accessibility -->
+    <string name="copying">Copying file…</string>
+
+    <!-- Attachment error messages (Batch 5) -->
+    <string name="attach_error_type">That file type is not allowed. Choose a PDF, JPEG, PNG, WebP, or plain text file.</string>
+    <string name="attach_error_size">The file is larger than 10 MB.</string>
+    <string name="attach_error_generic">Could not copy the file. Please try again.</string>
+    <string name="attach_missing">The attachment file could not be found.</string>
+    <string name="attach_no_viewer">No app on this device can open that file type.</string>
+
+    <!-- ================================================================
+         Detail screen
+         ================================================================ -->
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="unpin">Unpin</string>
+
+    <!--
+         Body text format.
+         %1$s category  %2$s tags  %3$s summary  %4$s detailed notes
+         %5$d reviews  %6$s created date  %7$s updated date  %8$s sync status
+    -->
+    <string name="details">Category: %1$s\nTags: %2$s\n\n%3$s\n\n%4$s\n\nReviews: %5$d\nCreated: %6$s\nUpdated: %7$s\nStatus: %8$s</string>
+
+    <!-- Full sync-error line in detail screen: "Error: <message>" -->
+    <!-- %1$s the error string recorded by the sync worker -->
+    <string name="sync_error_detail">Error: %1$s</string>
+
+    <!-- ================================================================
+         Category management screen
+         ================================================================ -->
+    <string name="categories">Manage categories</string>
+    <string name="add_category">Add category</string>
+    <string name="category_name">Category name</string>
+    <string name="name_taken">That name is empty or already in use</string>
+    <string name="protected_category">Uncategorized cannot be changed</string>
+    <!-- %1$s the category being deleted -->
+    <string name="delete_category">Delete \"%1$s\"? Its entries will move to Uncategorized.</string>
+    <!-- Confirmation dialog when deleting an entry from the detail screen -->
+    <string name="confirm_delete">Delete this entry? This cannot be undone from this screen.</string>
+
+    <!-- ================================================================
+         Settings screen (import / export + demo sync toggle)
+         ================================================================ -->
+    <string name="import_export">Settings</string>
+
+    <!-- Section headings -->
+    <string name="export_section">Export data</string>
+    <string name="import_section">Import data</string>
+
+    <!-- Button labels -->
+    <string name="export_json">Export as JSON</string>
+    <string name="export_csv">Export as CSV</string>
+    <string name="import_json">Import from JSON</string>
+    <string name="import_csv">Import from CSV</string>
+
+    <!-- Export result dialogs -->
+    <string name="export_ok">File saved successfully.</string>
+    <string name="export_failed">Could not write the file. Please try again.</string>
+
+    <!-- Import result dialog -->
+    <string name="import_complete">Import complete</string>
+    <!--
+         %1$d total records read
+         %2$d inserted (new)
+         %3$d updated  (same id, newer lastUpdated)
+         %4$d skipped  (same id, same or older lastUpdated)
+         %5$d failed   (parse or DB error)
+    -->
+    <string name="import_summary">Read: %1$d\nInserted: %2$d\nUpdated: %3$d\nSkipped: %4$d\nFailed: %5$d</string>
+
+    <!-- Progress spinner description -->
+    <string name="working">Working\u2026</string>
+
+    <!-- ================================================================
+         Demo sync settings (part of Settings screen)
+         ================================================================ -->
+    <!--
+         This warning is shown prominently above the sync toggle.
+         httpbin.org is a public echo service: it reflects the POST body back
+         over HTTPS but does NOT persist any data.  This is NOT a backup.
+    -->
+    <string name="sync_warning">WARNING: Demo sync only. Entries are sent over HTTPS to httpbin.org, a public test service that echoes data back and does NOT store it. This is not a backup or multi-device sync. Enable only to test WorkManager and OkHttp integration.</string>
+    <string name="sync_enable">Enable demo background sync</string>
+    <string name="view_sync_status">View sync status</string>
+
+    <!-- ================================================================
+         Sync status screen
+         ================================================================ -->
+    <string name="sync_title">Sync status</string>
+    <string name="sync_retry">Retry failed entries</string>
+    <string name="sync_failed_header">Entries with permanent errors</string>
+
+    <!-- %1$d count of entries waiting to upload -->
+    <string name="sync_pending_count">Pending uploads: %1$d</string>
+    <!-- %1$d count of entries whose last upload was permanently rejected -->
+    <string name="sync_failed_count">Permanently failed: %1$d</string>
+
+    <!-- Timestamps: "Never" when the value is 0 (sync has never run) -->
+    <!-- %1$s formatted date-time string -->
+    <string name="sync_last_attempt">Last attempt: %1$s</string>
+    <string name="sync_last_success">Last success: %1$s</string>
+    <string name="sync_never">Never</string>
+
+    <!-- WorkManager state labels -->
+    <string name="sync_state_idle">Status: idle</string>
+    <string name="sync_state_running">Status: running</string>
+    <string name="sync_state_enqueued">Status: enqueued (waiting for network)</string>
+    <string name="sync_state_succeeded">Status: last run succeeded</string>
+    <string name="sync_state_failed">Status: last run failed</string>
+    <string name="sync_state_blocked">Status: blocked (waiting for constraints)</string>
+    <string name="sync_state_cancelled">Status: cancelled</string>
+
+    <!-- SyncAdapter row subtitles -->
+    <!-- %1$s category name -->
+    <string name="sync_pending_label">Pending — %1$s</string>
+    <!-- %1$s error message recorded by SyncWorker -->
+    <string name="sync_error_label">Error: %1$s</string>
+
+</resources>
