@@ -6,6 +6,16 @@ SAF, LiveData, ViewModels, and offline-first architecture.
 
 ---
 
+## Screenshots
+
+| Main list | Editor | Settings & Sync |
+|:---------:|:------:|:---------------:|
+| ![Main list screen showing dashboard counts, search bar, category filter, sort spinner, entry cards with Pending/Synced badges and FAB](docs/screenshots/screen_main.png) | ![Editor screen showing Title, Category, Tags, Summary, Notes fields, attachment picker, pin checkbox, Save and Cancel buttons](docs/screenshots/screen_editor.png) | ![Settings screen showing Export/Import JSON and CSV buttons, demo sync warning banner, sync toggle and View sync status button](docs/screenshots/screen_settings.png) |
+
+> Screenshots taken on a physical Android device running the debug build.
+
+---
+
 ## Purpose and features
 
 The app lets a user create, search, categorise, and review personal knowledge
