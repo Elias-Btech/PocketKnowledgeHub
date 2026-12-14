@@ -10,7 +10,7 @@ SAF, LiveData, ViewModels, and offline-first architecture.
 
 | Main list | Editor | Settings & Sync |
 |:---------:|:------:|:---------------:|
-| ![Main list screen showing dashboard counts, search bar, category filter, sort spinner, entry cards with Pending/Synced badges and FAB](docs/screenshots/screen_main.png) | ![Editor screen showing Title, Category, Tags, Summary, Notes fields, attachment picker, pin checkbox, Save and Cancel buttons](docs/screenshots/screen_editor.png) | ![Settings screen showing Export/Import JSON and CSV buttons, demo sync warning banner, sync toggle and View sync status button](docs/screenshots/screen_settings.png) |
+| ![Main list screen showing dashboard counts, search bar, category filter, sort spinner, entry cards with Pending badges and FAB](docs/screenshots/screen_main.jpg) | ![Editor screen showing Title, Category, Tags, Summary, Notes fields, attachment picker, pin checkbox, Save and Cancel buttons](docs/screenshots/screen_editor.jpg) | ![Settings screen showing Export/Import JSON and CSV buttons, demo sync warning banner, sync toggle and View sync status button](docs/screenshots/screen_settings.jpg) |
 
 > Screenshots taken on a physical Android device running the debug build.
 
